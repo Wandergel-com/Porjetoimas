@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foto Ímã Personalizado • Lembranças que Ficam na Geladeira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div id="cursor-spotlight" aria-hidden="true"></div>
+  <canvas id="gold-particles" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-logo" aria-label="Início">
+        <span class="brand-mark">✦</span>
+        <span class="brand-name">Foto Ímã &amp; Memória</span>
+      </a>
+      <nav class="main-nav">
+        <a href="#galeria">Galeria</a>
+        <a href="#resistencia">Qualidade</a>
+        <a href="#precos">Valores</a>
+        <a href="#simulador" class="nav-cta">Monte Seu Pedido</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="topo" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge-pill">✦ Especialistas em Foto Ímãs (7 × 9,5 cm)</span>
+        <h1 class="hero-title">Memórias magnéticas com brilho fotográfico que encantam de verdade.</h1>
+        <p class="hero-subtitle">
+          Foto ímãs personalizados no formato <strong>7 × 9,5 cm</strong> (vertical e horizontal), com laminação protetora, manta magnética total no verso e <strong>prévia digital para aprovação</strong> antes da produção.
+        </p>
+        <div class="hero-actions">
+          <a href="#simulador" class="btn btn-rose">Montar Meu Lote de Foto Ímãs</a>
+          <a href="#galeria" class="btn btn-sage-outline">Ver 27 Modelos</a>
+        </div>
+        <ul class="hero-perks">
+          <li>✓ Arte enviada para aprovação</li>
+          <li>✓ 1ª alteração grátis</li>
+          <li>✓ Lotes a partir de 18 unidades</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <div class="tilt-card hero-showcase-card" data-tilt>
+          <div class="card-shine"></div>
+          <img
+            src="assets/img/hero-foto-ima.jpg"
+            alt="Foto ímãs personalizados infantis nos temas safári, jardim e astronauta"
+            data-smart-img="hero-foto-ima"
+            class="hero-img"
+          />
+          <div class="hero-caption">
+            <span>Tamanho padrão 7 × 9,5 cm</span>
+            <strong>Acabamento laminado • Manta magnética total</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" class="section-block">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill">Galeria de Modelos • 7 × 9,5 cm</span>
+        <h2>Escolha o estilo que combina com o seu momento</h2>
+        <p>Você envia a foto e o tema — nós montamos a arte com carinho e enviamos para sua aprovação antes de imprimir.</p>
+      </div>
+
+      <div class="tabs-bar" role="tablist" aria-label="Categorias de Foto Ímãs">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="infantil">
+          1. Lembranças Infantis (9)
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="polaroid">
+          2. Estilo Polaroide (9)
+        </button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="outros">
+          3. Outros Personalizados (9)
+        </button>
+      </div>
+
+      <div class="tab-panel active" id="panel-infantil" role="tabpanel">
+        <div class="gallery-grid" id="grid-infantil"></div>
+      </div>
+
+      <div class="tab-panel" id="panel-polaroid" role="tabpanel">
+        <div class="gallery-grid" id="grid-polaroid"></div>
+      </div>
+
+      <div class="tab-panel" id="panel-outros" role="tabpanel">
+        <div class="gallery-grid" id="grid-outros"></div>
+      </div>
+
+      <div class="idea-callout-wrap">
+        <a href="#simulador" class="idea-callout-link">
+          “Envie sua Idéia que criamos sua arte personalizada”
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="resistencia" class="section-block section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill">Comparativo de Qualidade</span>
+        <h2>Por que nossos produtos são melhores e mais resistentes?</h2>
+        <p>Arraste o controle para comparar o acabamento de papel fotográfico em dupla camada estruturada com manta magnética total frente a impressões comuns.</p>
+      </div>
+
+      <div class="compare-wrapper">
+        <div class="compare-box" id="compare-box">
+          <div class="compare-layer compare-after">
+            <div class="compare-inner">
+              <span class="compare-tag tag-gold">Nosso Padrão • Estruturado &amp; Laminado</span>
+              <h3>Papel Fotográfico em dupla camada estruturada para maior resistência e qualidade</h3>
+              <p>Impressão fotográfica nítida, laminação protetora contra respingos e toque diário, estrutura firme e manta magnética total no verso que fixa de ponta a ponta na geladeira.</p>
+              <div class="compare-specs">
+                <span>✦ Medida 7 × 9,5 cm (vert. ou horiz.)</span>
+                <span>✦ Prévia digital antes de produzir</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="compare-layer compare-before" id="compare-before">
+            <div class="compare-inner">
+              <span class="compare-tag tag-muted">Impressão Comum</span>
+              <h3>Papel fino sem proteção e fixação parcial</h3>
+              <p>Desbota ou marca com facilidade ao manusear, perde firmeza com o tempo e, quando usa apenas um pedaço pequeno de ímã, pode envergar ou escorregar.</p>
+              <div class="compare-specs">
+                <span>• Sem camada protetora</span>
+                <span>• Menor durabilidade no dia a dia</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="compare-divider" id="compare-divider" style="left: 50%;">
+            <div class="compare-handle" aria-hidden="true">↔</div>
+          </div>
+
+          <input
+            type="range"
+            min="5"
+            max="95"
+            value="50"
+            id="compare-range"
+            class="compare-range"
+            aria-label="Comparar qualidade da impressão e estrutura"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="precos" class="section-block">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill">Transparência &amp; Lotes</span>
+        <h2>Como funciona o cálculo do seu pedido</h2>
+        <p>Valores claros separados entre criação/tratamento da arte (taxa única por pedido) e produção por lotes fechados de <strong>18 unidades (7 × 9,5 cm)</strong>.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="pricing-card tilt-card" data-tilt>
+          <div class="card-shine"></div>
+          <span class="pricing-tag">Passo 1 • Taxa Única</span>
+          <h3>Criação &amp; Tratamento de Arte</h3>
+          <div class="price-big">R$ 20,00 <span>/ pedido</span></div>
+          <p>Inclui montagem da arte com o tema escolhido, tratamento da foto enviada, envio da prévia digital e <strong>1ª alteração grátis</strong>.</p>
+          <ul class="pricing-list">
+            <li>✓ Prévia enviada para aprovação</li>
+            <li>✓ 1 rodada de ajuste gratuita</li>
+            <li>• Alterações extras: R$ 15,00 / rodada</li>
+          </ul>
+        </article>
+
+        <article class="pricing-card featured tilt-card" data-tilt>
+          <div class="card-shine"></div>
+          <span class="pricing-tag gold-badge">Mais Pedido • 7 × 9,5 cm</span>
+          <h3>Lote de 18 Foto Ímãs</h3>
+          <div class="price-big">R$ 55,00 <span>/ lote de 18 un.</span></div>
+          <p>Ideal para lembrancinhas de aniversário infantil, estilo Polaroid, família, pet, Save the Date e datas especiais.</p>
+          <ul class="pricing-list">
+            <li>✓ 18 unidades (7 × 9,5 cm)</li>
+            <li>✓ Laminação + manta magnética total</li>
+            <li>✓ 1º pedido com arte: R$ 75,00 (36 un.: R$ 130)</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="rules-banner">
+        <div>
+          <strong>Prazo e Pagamento:</strong> A arte é iniciada após o sinal de <strong>50%</strong> e enviada para sua aprovação. A produção segue após a aprovação final, com retirada sem custo ou envio combinado no WhatsApp.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="simulador" class="section-block section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge-pill">Simulador Interativo</span>
+        <h2>Monte seu pedido de Foto Ímãs</h2>
+        <p>Selecione o tipo de produto, o lote e o estilo. A prévia conceitual e as opções ajustam-se automaticamente à sua escolha.</p>
+      </div>
+
+      <div class="simulator-layout">
+        <form id="order-form" class="sim-controls">
+          <div class="form-group">
+            <label for="prod-type">1. Tipo de Foto Ímã</label>
+            <select id="prod-type" name="prod-type">
+              <option value="infantil">Lembrança Infantil (7 × 9,5 cm)</option>
+              <option value="polaroid">Estilo Polaroide (7 × 9,5 cm)</option>
+              <option value="outros">Outros Personalizados (7 × 9,5 cm)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="lot-qty">2. Quantidade em Unidades (Lotes de 18)</label>
+            <select id="lot-qty" name="lot-qty"></select>
+          </div>
+
+          <div class="form-group">
+            <label for="style-select" id="style-label">3. Estilo ou Tema</label>
+            <select id="style-select" name="style-select"></select>
+          </div>
+
+          <div class="form-group" id="custom-theme-wrap">
+            <label for="custom-theme">Tema / Personagem / Ocasião desejado</label>
+            <input
+              type="text"
+              id="custom-theme"
+              placeholder="Ex.: Super-Herói, Princesa, Safari, Jardim, ou sua ideia..."
+            />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="client-name">Nome / Homenageado</label>
+              <input type="text" id="client-name" placeholder="Ex.: Davi, Helena, Ana &amp; Lucas" />
+            </div>
+            <div class="form-group">
+              <label for="client-detail" id="detail-label">Idade ou Data</label>
+              <input type="text" id="client-detail" placeholder="Ex.: 4 Anos ou 15/08/2026" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="event-date">Mensagem personalizada</label>
+            <input type="text" id="event-date" placeholder="Ex.: Obrigado pela Presença ou Nome da Comemoração" />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="delivery-mode">4. Entrega ou Retirada</label>
+              <select id="delivery-mode" name="delivery-mode">
+                <option value="envio">Envio por CEP (origem 13177-362)</option>
+                <option value="retirada">Para Retirada (Grátis • R$ 0,00)</option>
+              </select>
+            </div>
+            <div class="form-group" id="cep-group">
+              <label for="cep-destino">CEP de Destino</label>
+              <input
+                type="text"
+                id="cep-destino"
+                name="cep-destino"
+                inputmode="numeric"
+                maxlength="9"
+                placeholder="Ex.: 13177-362"
+              />
+            </div>
+          </div>
+
+          <p id="cep-status" class="preview-note" style="margin-top: -6px; margin-bottom: 12px;">
+            Origem: CEP 13177-362 • Digite o CEP de destino para estimar o frete ou escolha Para Retirada.
+          </p>
+
+          <div class="quote-box" id="quote-summary">
+            <div class="quote-line">
+              <span>Taxa única de arte (inclui 1ª revisão grátis):</span>
+              <strong id="q-art">R$ 20,00</strong>
+            </div>
+            <div class="quote-line">
+              <span id="q-lot-label">Produção (18 unidades):</span>
+              <strong id="q-prod">R$ 55,00</strong>
+            </div>
+            <div class="quote-line">
+              <span id="q-shipping-label">Frete estimado (origem 13177-362):</span>
+              <strong id="q-shipping">R$ 0,00</strong>
+            </div>
+            <div class="quote-line total">
+              <span>Estimativa Total:</span>
+              <strong id="q-total">R$ 75,00</strong>
+            </div>
+            <div class="quote-sub">
+              Sinal de 50% (inclui frete estimado): <strong id="q-deposit">R$ 37,50</strong> • Alterações extras: R$ 15,00/rodada
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-rose btn-full">
+            Enviar Pedido no WhatsApp (e Anexar Foto)
+          </button>
+        </form>
+
+        <aside class="sim-preview-panel">
+          <div class="preview-header-tag">Prévia Conceitual Sincronizada</div>
+          <div class="preview-frame tilt-card" data-tilt>
+            <div class="card-shine"></div>
+            <img
+              id="preview-img"
+              src="assets/img/ima-infantil-heroi.jpg"
+              alt="Prévia conceitual do Foto Ímã"
+              class="preview-img"
+            />
+            <div class="preview-overlay">
+              <span class="preview-badge" id="preview-badge">7 × 9,5 cm • Lembrança Infantil</span>
+              <h3 id="preview-title">Super-Herói (Corpo Inteiro)</h3>
+              <p id="preview-text">Nome: Seu nome aqui • Idade/Data: —</p>
+            </div>
+          </div>
+          <p class="preview-note">
+            * Imagem conceitual do modelo selecionado. Após o envio no WhatsApp, você envia a foto e recebe a arte montada para aprovar antes da impressão.
+          </p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="guia-qualidade" class="section-block">
+    <div class="container">
+      <div class="quality-card">
+        <span class="badge-pill">📷 Guia de Qualidade</span>
+        <h2>Como escolher a melhor foto para o seu Foto Ímã</h2>
+        <p class="quality-lead">Uma boa foto faz toda a diferença no recorte, nas cores e na nitidez final da lembrancinha.</p>
+
+        <div class="quality-grid">
+          <div class="quality-item">
+            <div class="quality-icon">☀️</div>
+            <h3>Boa Iluminação</h3>
+            <p>Prefira fotos tiradas de dia ou em ambiente bem iluminado, evitando sombras fortes no rosto ou flash estourado.</p>
+          </div>
+          <div class="quality-item">
+            <div class="quality-icon">✂️</div>
+            <h3>Sem Cortes na Cabeça</h3>
+            <p>Escolha fotos onde o rosto, cabelo, chapéu ou pose de corpo inteiro apareçam completos, sem cortar as bordas.</p>
+          </div>
+          <div class="quality-item">
+            <div class="quality-icon">🖼️</div>
+            <h3>Envie o Arquivo Original</h3>
+            <p>Envie a foto original da galeria ou do WhatsApp (em alta resolução), evitando prints de tela que perdem nitidez.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-logo">
+          <span class="brand-mark">✦</span>
+          <span class="brand-name">Foto Ímã &amp; Memória</span>
+        </div>
+        <p class="footer-copy">Foto ímãs personalizados no tamanho 7 × 9,5 cm com arte para aprovação e acabamento caprichado.</p>
+      </div>
+      <a
+        href="https://wa.me/5519997445456?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido%20de%20Foto%20%C3%8Dm%C3%A3s%20personalizados."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-rose"
+      >
+        Falar no WhatsApp
+      </a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
